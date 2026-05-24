@@ -1,0 +1,9 @@
+{
+  "name": "algorithms",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test:arrays": "node scripts/run-topic-tests.js 1-arrays-hashing"
+  }
+}
